@@ -2,6 +2,15 @@
 
 All notable changes to `lara-forms-builder` will be documented in this file.
 
+## v2.7.0 - 2026-12-08
+
+### What's Changed
+
+* Added optional icon, iconClass, iconWrapperClass and confirmButtonCla… by @sheol77 in https://github.com/wisam-alhennawi/lara-forms-builder/pull/100
+* Release: v2.7.0 by @wisam-alhennawi in https://github.com/wisam-alhennawi/lara-forms-builder/pull/101
+
+**Full Changelog**: https://github.com/wisam-alhennawi/lara-forms-builder/compare/v2.6.0...v2.7.0
+
 ## v2.6.0 - 2026-11-19
 
 ### What's Changed
